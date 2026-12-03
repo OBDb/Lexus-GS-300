@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Lexus_GS"
+
+generations:
+  - name: "Second Generation (S160)"
+    start_year: 1998
+    end_year: 2005
+    description: "Rear-drive sedan with the 3.0 L 2JZ-GE inline six and a five-speed automatic."
+  - name: "Third Generation (S190)"
+    start_year: 2006
+    end_year: 2006
+    description: "The GS 300 name's last year in North America, with the 3.0 L 3GR-FSE V6, before the GS 350 replaced it."
